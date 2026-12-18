@@ -1,4 +1,4 @@
-services:
+﻿services:
   postgres:
     image: postgres:17-alpine
     container_name: asyncfile-postgres
@@ -23,3 +23,4 @@ services:
 
 volumes:
   postgres_data:
+
